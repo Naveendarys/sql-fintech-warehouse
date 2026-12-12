@@ -12,7 +12,7 @@ A synthetic payments warehouse with a tamper resistant ledger and ten analytical
 
 ## Run
 ```
-docker compose up -d
+# needs a running PostgreSQL 14 or newer
 pip install -r requirements.txt
 python3 run_queries.py
 python3 -m unittest
